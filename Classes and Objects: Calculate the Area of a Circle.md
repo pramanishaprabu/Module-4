@@ -12,15 +12,20 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
+```
+import math
+pi_value=math.pi
 class cse:
-    def mech(self, r):
-        print(3.14 * r * r)
+    def mech(self,radius):
+        circle_area=(radius**2)*(pi_value)
+        return round(circle_area,2)
+radius=int(input())
+circle1=cse()
+print("Area of circle:",circle1.mech(radius))
+```
 
-r = int(input())
-obj = cse()
-obj.mech(r)
 ## Output
-5
-78.5
+<img width="756" height="232" alt="image" src="https://github.com/user-attachments/assets/66c9c0f1-d562-49f6-90c7-aadeada7c2ff" />
+
 ## Result
 Thus, the Python program to calculate the area of a circle using classes and objects was executed successfully and the output was verified.
